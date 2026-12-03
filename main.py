@@ -2,8 +2,8 @@ import re
 from playwright.sync_api import Page, expect
 
 
-def test_google_search(page: Page):
-    # 1. Открываем главную страницу Google
+def test_duckduckgo_search(page: Page):
+    # 1. Открываем главную страницу Duckduckgo
     page.goto("https://duckduckgo.com")
 
     # 2. Находим поисковую строку и вводим запрос
